@@ -39,7 +39,7 @@
     <h2>2. Data We Access and Store</h2>
     <ul>
       <li><strong>Local Storage:</strong> Messages, preferences, and app data are stored locally on your device. Falls does not operate external servers to collect or store your personal messages or data.</li>
-      <li><strong>Google Drive API (Backup &amp; Restore):</strong> If you sign in with Google to back up or restore data, the app accesses only the files/data needed for that feature using the narrowest scope required.</li>
+      <li><strong>Google Drive API (<code>drive.appdata</code> Backup &amp; Restore):</strong> If you choose to back up or restore data with Google Drive, KiwiMessages accesses only its own private application data folder (<code>appDataFolder</code>) for backup and restore—not your other Drive files. Data in the app data folder is hidden from the standard Drive file list and can be removed from within the app, from your Drive app settings, or by revoking access in <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</li>
       <li><strong>No Sale or Ad Tracking:</strong> User data is never sold, and Google user data is never used for advertising.</li>
     </ul>
 
