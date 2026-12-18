@@ -41,7 +41,7 @@
 <body>
   <p><a href="index.html">&larr; Back to KiwiMessages Home</a></p>
   <h1>Privacy Policy for KiwiMessages</h1>
-  <p class="meta">Effective Date: December 13, 2026</p>
+  <p class="meta">Effective Date: December 19, 2026</p>
 
   <p>
     This Privacy Policy explains how <strong>KiwiMessages</strong> ("the App"), developed by Falls, accesses, uses, stores, and protects user information, including data accessed through Google APIs.
@@ -49,18 +49,32 @@
 
   <h2>1. Information Accessed &amp; How It Is Used</h2>
   <ul>
-    <li><strong>SMS &amp; MMS Messages (Device Permission):</strong> Accessed locally on your Android device solely to display conversations, send and receive text messages, and generate user-initiated backup files.</li>
-    <li><strong>Device Contacts (Device Permission):</strong> Accessed locally on your Android device to display contact names and phone numbers alongside message threads. Contacts are never uploaded to any external developer server.</li>
+    <li><strong>SMS &amp; MMS Messages (Device Permission):</strong> KiwiMessages is an SMS messaging app and can be set as your default SMS app. Messages are accessed locally on your Android device solely to display conversations, send and receive text messages, show notifications for incoming messages, organise your inbox, and generate user-initiated backup files. The App keeps a local copy of your messages in its own private storage on your device so the inbox loads quickly.</li>
+    <li><strong>Device Contacts (Device Permission):</strong> Accessed locally on your Android device to display contact names, photos, and phone numbers alongside message threads. Contacts are never uploaded to any external developer server.</li>
+    <li><strong>Notifications (Device Permission):</strong> Used to alert you to new messages, to offer quick actions on a notification (such as Delete or Copy OTP), and to tell you if a scheduled message could not be sent.</li>
+    <li><strong>Alarms &amp; Reminders and Device Start-up (Device Permissions):</strong> Used only so that messages you schedule are sent at the time you chose, even when the App is closed, and are restored if your device restarts or the App is updated. See Section 2.</li>
     <li><strong>Google Drive App Data (<code>https://www.googleapis.com/auth/drive.appdata</code>):</strong> When you explicitly sign in with Google and trigger a backup or restore, KiwiMessages accesses only its own hidden application data folder (<code>appDataFolder</code>) in your personal Google Drive to upload, list, prune (keeping up to the 5 most recent backups), and restore your SMS backup JSON files. The App cannot read, modify, or delete any other files in your Google Drive.</li>
     <li><strong>Google Account Email:</strong> Used solely to identify which Google account is connected for Google Drive backups inside the App's settings screen.</li>
   </ul>
 
-  <h2>2. Data Storage, Sharing &amp; Transfers</h2>
+  <h2>2. Features That Process Data on Your Device</h2>
   <p>
-    KiwiMessages operates on a local-first architecture. The developer does not operate backend servers that collect, log, analyze, sell, or share your SMS messages, contacts, or Google Drive backup files. Your backup files are transmitted directly over encrypted HTTPS connections between your Android device and Google's servers.
+    The following features run entirely on your device. They do not send your message content to the developer or to any third party.
+  </p>
+  <ul>
+    <li><strong>One-time passcode (OTP) detection:</strong> The App scans the text of incoming messages on your device to recognise verification codes, so it can label them, group them in an OTP folder, and offer a "Copy OTP" button on the notification. A code is copied to your clipboard only when you tap that button. On Android versions that support it, the copied code is marked as sensitive so it is hidden from clipboard previews. Other apps can read the clipboard according to your Android version and settings, so please be careful where you paste codes.</li>
+    <li><strong>Message sorting, folders and rules:</strong> Categories such as Personal, Transactions, OTP and Promotions, custom folder rules, archived chats, blocked senders, starred messages, and your display preferences are stored only on your device.</li>
+    <li><strong>Scheduled messages:</strong> When you schedule a message, its recipient, text, and send time are saved on your device and registered with Android's alarm system. At the chosen time, the App sends the message through your device and carrier as a normal SMS. The saved entry is deleted once the message has been sent or cancelled.</li>
+    <li><strong>Automatic clean-up (optional):</strong> If you turn on automatic deletion of old OTP or promotional messages in Settings, the App deletes matching messages from your device after the period you choose. This is off by default.</li>
+    <li><strong>Update checks:</strong> If you use "Check for updates", the check is performed by Google Play on your device. The developer does not receive information about it.</li>
+  </ul>
+
+  <h2>3. Data Storage, Sharing &amp; Transfers</h2>
+  <p>
+    KiwiMessages operates on a local-first architecture. The developer does not operate backend servers that collect, log, analyze, sell, or share your SMS messages, contacts, scheduled messages, or Google Drive backup files. Your backup files are transmitted directly over encrypted HTTPS connections between your Android device and Google's servers. Text messages you send travel through your mobile carrier like any other SMS, and your carrier's own terms and privacy practices apply to them.
   </p>
 
-  <h2>3. Google API Services User Data Policy (Limited Use)</h2>
+  <h2>4. Google API Services User Data Policy (Limited Use)</h2>
   <p>
     KiwiMessages's use and transfer to any other app of information received from Google APIs will adhere to the
     <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
@@ -71,12 +85,35 @@
     <li>Google user data is never sold, transferred to third parties, used for advertising, or used to train artificial intelligence or machine learning models.</li>
   </ul>
 
-  <h2>4. Data Retention &amp; Deletion</h2>
+  <h2>5. Data Retention &amp; Deletion</h2>
   <p>
-    KiwiMessages automatically retains only the 5 most recent backup files in your Google Drive <code>appDataFolder</code> and deletes older backup files automatically. You can revoke KiwiMessages's access to your Google account and delete all hidden app data at any time through your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> settings, or uninstall the App to remove local app data from your device.
+    Messages, contacts information, scheduled messages and settings stay on your device until you delete them or uninstall the App. You can delete messages or cancel a scheduled message at any time inside the App. Uninstalling the App removes its local data from your device (messages stored in your phone's system SMS database remain there unless you delete them).
+  </p>
+  <p>
+    KiwiMessages automatically retains only the 5 most recent backup files in your Google Drive <code>appDataFolder</code> and deletes older backup files automatically. You can revoke KiwiMessages's access to your Google account and delete all hidden app data at any time through your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> settings.
   </p>
 
-  <h2>5. Contact</h2>
+  <h2>6. Permissions You Control</h2>
+  <p>
+    You can review or withdraw any permission (SMS, Contacts, Notifications, Alarms &amp; reminders) at any time in your Android system settings. Some features will stop working if a permission is withdrawn. For example, without the SMS permission the App cannot send or show messages, and without the Alarms &amp; reminders permission scheduled messages may be sent a few minutes late.
+  </p>
+
+  <h2>7. Security</h2>
+  <p>
+    Your data is kept in the App's private storage on your device, which other apps cannot normally access. No method of storage or transmission is completely secure, and we cannot guarantee absolute security. We recommend keeping your device locked and up to date.
+  </p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>
+    KiwiMessages is not directed at children under 13, and the developer does not knowingly collect personal information from children.
+  </p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>
+    This policy may be updated as the App changes. The effective date at the top shows when it was last revised, and significant changes will be reflected in the App's release notes.
+  </p>
+
+  <h2>10. Contact</h2>
   <p>
     If you have any questions about this Privacy Policy or your data, contact:
     <a href="mailto:support.falls@gmail.com">support.falls@gmail.com</a>
